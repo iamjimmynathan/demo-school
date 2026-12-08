@@ -1,0 +1,6 @@
+{
+  "name": "Northstar International Academy",
+  "description": "Concept school website for Northstar International Academy — Inspiring Minds. Building Futures. Designed and developed by Quoll Digital Solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
